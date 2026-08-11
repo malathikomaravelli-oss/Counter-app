@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter App</title>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <h1>Counter</h1>
+
+    <p><span id="count">0</span></p>
+
+    <button id="button-increase">Increase</button>
+    <button id="button-decrease">Decrease</button>
+    <button id="button-reset">Reset</button>
+</div>
+
+<script>
+
+window.onload = function () {
+
+    var count = 0;
+
+    var appendCount = document.getElementById("count");
+
+    var buttonIncrease = document.getElementById("button-increase");
+    var buttonDecrease = document.getElementById("button-decrease");
+    var buttonReset = document.getElementById("button-reset");
+
+
+    buttonIncrease.onclick = function () {
+        count++;
+        appendCount.innerHTML = count;
+    }
+
+
+    buttonDecrease.onclick = function () {
+        count--;
+        appendCount.innerHTML = count;
+    }
+
+
+    buttonReset.onclick = function () {
+        count = 0;
+        appendCount.innerHTML = count;
+    }
+
+}
+
+</script>
+
+</body>
+</html>
